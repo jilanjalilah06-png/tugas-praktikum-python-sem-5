@@ -1,0 +1,5 @@
+2026-11-05 23:47:16 | DEBUG    | si_app | Query SQL: SELECT * FROM mahasiswa WHERE nim='2021001234'
+2026-11-05 23:47:16 | INFO     | si_app | User admin berhasil login
+2026-11-05 23:47:16 | WARNING  | si_app | Penggunaan memori mencapai 85%
+2026-11-05 23:47:16 | ERROR    | si_app | Gagal mengirim email ke dosen@univ.ac.id
+2026-11-05 23:47:16 | CRITICAL | si_app | Koneksi database utama terputus!
