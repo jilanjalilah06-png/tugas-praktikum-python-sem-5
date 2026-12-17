@@ -1,0 +1,28 @@
+RINGKASAN LAPORAN
+Baris awal: 208
+Duplikat dihapus: 8
+Missing values ditangani: 10
+Baris akhir: 200
+
+Statistik deskriptif:
+           Harga  Kuantitas       Total
+count     200.00     200.00      200.00
+mean   260930.00       9.68  2490710.00
+std    130127.71       5.51  2031240.82
+min     13000.00       1.00    55000.00
+25%    166000.00       5.00   825000.00
+50%    256000.00       9.00  1974000.00
+75%    374000.00      14.25  3737250.00
+max    498000.00      19.00  8928000.00
+
+Korelasi:
+           Harga  Kuantitas  Total
+Harga       1.00      -0.02   0.62
+Kuantitas  -0.02       1.00   0.65
+Total       0.62       0.65   1.00
+
+Rata-rata Total per Kategori:
+Kategori
+Elektronik    2801638.89
+Furnitur      2409154.93
+ATK           2199543.86
